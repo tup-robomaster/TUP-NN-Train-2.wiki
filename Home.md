@@ -1,1 +1,3 @@
-Welcome to the TUP-NN-Train-2 wiki!
+本仓库的wiki    
+主要内容会关于本仓库的使用和一些训练/部署的小经验    
+不定期龟速更新中...
